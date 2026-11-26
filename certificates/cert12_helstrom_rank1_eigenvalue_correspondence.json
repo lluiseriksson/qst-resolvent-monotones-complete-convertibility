@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "det_check": "0",
+      "lam": "1/100",
+      "t_of_lam": "29/196"
+    },
+    {
+      "det_check": "0",
+      "lam": "1/50",
+      "t_of_lam": "1/6"
+    },
+    {
+      "det_check": "0",
+      "lam": "1/20",
+      "t_of_lam": "99/460"
+    },
+    {
+      "det_check": "0",
+      "lam": "1/10",
+      "t_of_lam": "133/470"
+    },
+    {
+      "det_check": "0",
+      "lam": "1/5",
+      "t_of_lam": "2/5"
+    },
+    {
+      "det_check": "0",
+      "lam": "1/2",
+      "t_of_lam": "351/490"
+    },
+    {
+      "det_check": "0",
+      "lam": "1",
+      "t_of_lam": "104/85"
+    }
+  ],
+  "theorem": "Theorem 1 (exact equivalence c_lam(sig) >= c_lam(rho) <=> ||sig - t f1||_1 <= ||rho - t f1||_1)"
+}

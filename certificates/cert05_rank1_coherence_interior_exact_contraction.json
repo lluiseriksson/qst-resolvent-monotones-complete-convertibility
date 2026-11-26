@@ -1,0 +1,29 @@
+{
+  "rows": [
+    {
+      "lam_star": "1/10",
+      "optimal_t11": "1",
+      "q": "17/50",
+      "remainder_2x2_det": "0",
+      "s0": "13/50",
+      "y_max": "9/50"
+    },
+    {
+      "lam_star": "1/10",
+      "optimal_t11": "1",
+      "q": "29/80",
+      "remainder_2x2_det": "0",
+      "s0": "7/20",
+      "y_max": "9/40"
+    },
+    {
+      "lam_star": "1/30",
+      "optimal_t11": "1",
+      "q": "39/100",
+      "remainder_2x2_det": "0",
+      "s0": "13/50",
+      "y_max": "11/50"
+    }
+  ],
+  "theorem": "Theorem 2 (exact interior-regime boundary achieved by T* = diag(1, 0) with exact contact at lam*)"
+}

@@ -1,0 +1,7 @@
+{
+  "L_Tstar_M": "-2901/6400",
+  "exact_match": true,
+  "h0": "19/36",
+  "resolvent_sum_bound": "-2901/6400",
+  "theorem": "Theorem 1 Proof Core (exact algebraic equality between Sylvester Lagrangian dual and <= D-1 resolvent sum)"
+}

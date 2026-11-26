@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, Lean 4 proofs, or verification certificates, please cite this work."
+title: "Complete Scalar Resolvent Characterization, Closed-Form Qutrit Boundaries, and Quantum-Coherence Advantage Beyond Blackwell Majorization in Quantum-State Texture"
+authors:
+  - family-names: "Eriksson"
+    given-names: "Lluis"
+version: "1.0.0"
+date-released: "2026-11-26"
+license: "MIT"
+repository-code: "https://github.com/lluiseriksson/qst-resolvent-monotones-complete-convertibility"
+keywords:
+  - quantum-state texture
+  - quantum resource theories
+  - resolvent monotones
+  - state convertibility
+  - Blackwell majorization
+  - Lean 4 formal verification

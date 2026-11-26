@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "exact_schur_residual": "0",
+      "q": "1/2",
+      "r0": "1/10",
+      "s0": "1/5",
+      "s0_star": "9/10",
+      "t_star_sq": "2/9",
+      "x0": "1/20",
+      "y_max_sq": "9/200"
+    },
+    {
+      "exact_schur_residual": "0",
+      "q": "11/20",
+      "r0": "1/10",
+      "s0": "1/4",
+      "s0_star": "11/10",
+      "t_star_sq": "5/22",
+      "x0": "1/20",
+      "y_max_sq": "11/160"
+    },
+    {
+      "exact_schur_residual": "0",
+      "q": "3/5",
+      "r0": "1/10",
+      "s0": "1/2",
+      "s0_star": "13/10",
+      "t_star_sq": "5/13",
+      "x0": "1/20",
+      "y_max_sq": "13/80"
+    },
+    {
+      "exact_schur_residual": "0",
+      "q": "1/2",
+      "r0": "1/10",
+      "s0": "9/10",
+      "s0_star": "9/10",
+      "t_star_sq": "1",
+      "x0": "1/20",
+      "y_max_sq": "81/400"
+    }
+  ],
+  "theorem": "Theorem 2 (non-degenerate r0!=x0 texture-weight contraction t* = x0*y_max/(r0*dq+x0^2) <= 1)"
+}

@@ -1,0 +1,6 @@
+name = "QstResolventComplete"
+version = "0.1.0"
+defaultTargets = ["QstResolventComplete"]
+
+[[lean_lib]]
+name = "QstResolventComplete"

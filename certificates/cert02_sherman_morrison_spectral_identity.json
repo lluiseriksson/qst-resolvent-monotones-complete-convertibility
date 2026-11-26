@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "c_rho": "169/1225",
+      "g_rho": "196/29",
+      "lam": "1/100",
+      "product": "1"
+    },
+    {
+      "c_rho": "19/115",
+      "g_rho": "460/99",
+      "lam": "1/20",
+      "product": "1"
+    },
+    {
+      "c_rho": "43/235",
+      "g_rho": "470/133",
+      "lam": "1/10",
+      "product": "1"
+    },
+    {
+      "c_rho": "173/845",
+      "g_rho": "3380/1537",
+      "lam": "1/4",
+      "product": "1"
+    },
+    {
+      "c_rho": "53/245",
+      "g_rho": "490/351",
+      "lam": "1/2",
+      "product": "1"
+    },
+    {
+      "c_rho": "19/85",
+      "g_rho": "85/104",
+      "lam": "1",
+      "product": "1"
+    },
+    {
+      "c_rho": "61/265",
+      "g_rho": "265/1386",
+      "lam": "5",
+      "product": "1"
+    },
+    {
+      "c_rho": "1457/6305",
+      "g_rho": "6305/64507",
+      "lam": "10",
+      "product": "1"
+    }
+  ],
+  "theorem": "Theorem 1 (exact Sherman-Morrison identity <f1|(rho+lam I)^{-1}|f1> = 1/(lam + c_lam(rho)))"
+}

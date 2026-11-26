@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "D": 2,
+      "boundary_rank1_remainder_bound": 2,
+      "deleon_cor3_general": 3,
+      "deleon_cor3_gsp": 2,
+      "kraus_operators_saved": 1
+    },
+    {
+      "D": 3,
+      "boundary_rank1_remainder_bound": 3,
+      "deleon_cor3_general": 7,
+      "deleon_cor3_gsp": 5,
+      "kraus_operators_saved": 4
+    },
+    {
+      "D": 4,
+      "boundary_rank1_remainder_bound": 4,
+      "deleon_cor3_general": 13,
+      "deleon_cor3_gsp": 10,
+      "kraus_operators_saved": 9
+    },
+    {
+      "D": 5,
+      "boundary_rank1_remainder_bound": 5,
+      "deleon_cor3_general": 21,
+      "deleon_cor3_gsp": 17,
+      "kraus_operators_saved": 16
+    },
+    {
+      "D": 6,
+      "boundary_rank1_remainder_bound": 6,
+      "deleon_cor3_general": 31,
+      "deleon_cor3_gsp": 26,
+      "kraus_operators_saved": 25
+    },
+    {
+      "D": 7,
+      "boundary_rank1_remainder_bound": 7,
+      "deleon_cor3_general": 43,
+      "deleon_cor3_gsp": 37,
+      "kraus_operators_saved": 36
+    },
+    {
+      "D": 8,
+      "boundary_rank1_remainder_bound": 8,
+      "deleon_cor3_general": 57,
+      "deleon_cor3_gsp": 50,
+      "kraus_operators_saved": 49
+    },
+    {
+      "D": 9,
+      "boundary_rank1_remainder_bound": 9,
+      "deleon_cor3_general": 73,
+      "deleon_cor3_gsp": 65,
+      "kraus_operators_saved": 64
+    },
+    {
+      "D": 10,
+      "boundary_rank1_remainder_bound": 10,
+      "deleon_cor3_general": 91,
+      "deleon_cor3_gsp": 82,
+      "kraus_operators_saved": 81
+    }
+  ],
+  "theorem": "Theorem 3(b) (sharp boundary Kraus-rank bound D vs De Leon Corollary 3 ceiling 1 + D(D-1))"
+}

@@ -1,0 +1,18 @@
+{
+  "blackwell_rho": "6/125",
+  "blackwell_sigma": "81/1250",
+  "blackwell_strict_violation": "21/1250",
+  "blackwell_test_t": "7/25",
+  "contraction_T": "diag(1, 0)",
+  "deleon_corollary3_ceiling": 7,
+  "kraus_rank_realization": 4,
+  "remainder_entries": {
+    "00": "107/1250",
+    "01": "42/625",
+    "11": "84/625",
+    "22": "23/50",
+    "det_2x2": "546/78125",
+    "trace_equals_r2": "17/25"
+  },
+  "theorem": "Theorem 3(a) (explicit rational QST channel T=diag(1,0) succeeds strictly while classical Blackwell fails by +21/1250)"
+}

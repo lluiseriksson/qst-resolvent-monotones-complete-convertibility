@@ -1,0 +1,13 @@
+{
+  "author": "Lluis Eriksson",
+  "certificates_count": 16,
+  "lean_theorems_count": 18,
+  "paper": "Paper 109",
+  "target_arxiv": "2611.34865v1",
+  "theorems_certified": [
+    "Theorem 1: Complete scalar resolvent characterization rho -> sigma <=> c_lam(sigma) >= c_lam(rho) for all lam > 0 <=> ||sigma - t f1||_1 <= ||rho - t f1||_1 for all t >= 0 in arbitrary dimension D >= 2, via self-contained simultaneous-diagonalization Sylvester duality (<= D-1 resolvent parameters, univariate degree <= 2D-2 polynomial decision)",
+    "Theorem 2: Exact closed-form two-regime analytic boundary for rank-1-coherence states and De Leon's entire Fig. 3 qutrit family (replacing numerical SDPs with C^1-matched square-root formulas, plus instant scalar witness c_{3/20}(sigma) - c_{3/20}(rho) = -3/50 on Eq. (64))",
+    "Theorem 3: Exact rational full-rank qutrit separation proving QST convertibility strictly beats classical spectral-measure Blackwell dominance (explicit T=diag(1,0) PSD certificate vs +21/1250 violation), exact Kraus rank 1 + r_T*max(1, r_Delta) with sharp ceiling D on r_Delta<=1 boundaries (saving (D-1)^2 over De Leon Corollary 3), and exact free-state mixing scaling"
+  ],
+  "zero_float_policy": true
+}

@@ -1,0 +1,26 @@
+{
+  "rows": [
+    {
+      "eps": "0",
+      "q_eps_at_transition": "7/10",
+      "q_transition": "7/10",
+      "r_eps_sq_exact_tangency": "9/50",
+      "s_eps_at_transition": "3/10"
+    },
+    {
+      "eps": "3/100",
+      "q_eps_at_transition": "52/75",
+      "q_transition": "205/291",
+      "r_eps_sq_exact_tangency": "7921/45000",
+      "s_eps_at_transition": "89/300"
+    },
+    {
+      "eps": "3/20",
+      "q_eps_at_transition": "2/3",
+      "q_transition": "37/51",
+      "r_eps_sq_exact_tangency": "289/1800",
+      "s_eps_at_transition": "17/60"
+    }
+  ],
+  "theorem": "Theorem 2 (exact C^1 transition q*(eps) = (63-50*eps)/(90*(1-eps)) for De Leon Fig. 3)"
+}

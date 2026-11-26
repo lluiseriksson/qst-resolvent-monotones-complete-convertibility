@@ -1,0 +1,87 @@
+{
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "bytes": 1301,
+      "file": "cert01_deleon_counterexample_scalar_obstruction.json",
+      "sha256": "606812f9e259773900f785d840e239f41891d2c1c5cdee2341205ae5ccff1f5a"
+    },
+    {
+      "bytes": 974,
+      "file": "cert02_sherman_morrison_spectral_identity.json",
+      "sha256": "0cbfec33f1fc116ffd8d4635cdd2e959af82a91dce57f81ffebcf9f36e52105f"
+    },
+    {
+      "bytes": 791,
+      "file": "cert03_resolvent_monotonicity_and_concavity.json",
+      "sha256": "2d3e37ce8b1d810e3ae97442789b1beb474c9be594b6fc65f1235c02658ea4f9"
+    },
+    {
+      "bytes": 671,
+      "file": "cert04_deleon_fig3_exact_transition_and_tangency.json",
+      "sha256": "83e093ec4df1ae591322ae749f06244db68883d2bb3514142da63d3d019e2e54"
+    },
+    {
+      "bytes": 614,
+      "file": "cert05_rank1_coherence_interior_exact_contraction.json",
+      "sha256": "fad31ca6866db5d7ab0d2dbcfd33acce2f31408ba778a2fcf1cc674b42a58f76"
+    },
+    {
+      "bytes": 943,
+      "file": "cert06_rank1_coherence_tw_regime_contraction.json",
+      "sha256": "d3d485bd5b2989c30a073202a8081b651f8ebcb123172895b9aa1677bc619e79"
+    },
+    {
+      "bytes": 924,
+      "file": "cert07_qutrit_separation_resolvent_strict_dominance.json",
+      "sha256": "4e0ddc5c73f84fc69477fea724d17eae1542d219dc0ae3a430f0a0f4226ec093"
+    },
+    {
+      "bytes": 539,
+      "file": "cert08_qutrit_separation_explicit_channel_vs_blackwell.json",
+      "sha256": "00d051eca3eb4ff65aaf1756afff224f2ef964245a5ca09ab26202e236946abf"
+    },
+    {
+      "bytes": 843,
+      "file": "cert09_d4_multipole_resolvent_certification.json",
+      "sha256": "fb792014bfd28a53cf3bbecb1b8a07d93afe6e5f0de5e52e75432fc4bd60a2b0"
+    },
+    {
+      "bytes": 902,
+      "file": "cert10_free_state_mixing_dilution_threshold.json",
+      "sha256": "aec07f3da51e24c7d4a4e3fde401a7f63350a39976549149d18f8be0704e85fd"
+    },
+    {
+      "bytes": 1215,
+      "file": "cert11_pure_target_resolvent_formula.json",
+      "sha256": "4d21f0a54760a39f4ad54782dfdbbe043a569d0e29add1cc44b7bf14dc4ec74d"
+    },
+    {
+      "bytes": 718,
+      "file": "cert12_helstrom_rank1_eigenvalue_correspondence.json",
+      "sha256": "a5b1383255ed9064b4ad505eb519c591cd86232bbb3eee77edba886dece0df51"
+    },
+    {
+      "bytes": 1615,
+      "file": "cert13_sharp_kraus_rank_reduction_table.json",
+      "sha256": "9a394c9195e27636ef3b0dfa643cf8977064e51ad0e12c1b4f977142b296f972"
+    },
+    {
+      "bytes": 234,
+      "file": "cert14_dual_sylvester_decomposition_exact_identity.json",
+      "sha256": "b16dd40f274b4f2fd9420213dfffc280115ac0b1d10f4feec6a959cdb921835c"
+    },
+    {
+      "bytes": 524,
+      "file": "cert15_general_qutrit_degree4_decision.json",
+      "sha256": "0d1f61749fae6714a570a42d0e2671a4cb604eab6de9ae8150001837cd95f45b"
+    },
+    {
+      "bytes": 1219,
+      "file": "cert16_master_summary_certificate.json",
+      "sha256": "546dbf8207167196c635da0dc8e6f1be2089900fc9626f6a37ae6488e4c9f05b"
+    }
+  ],
+  "paper": "paper109-qst-resolvent-monotones-complete-convertibility",
+  "target_arxiv": "2611.34865v1"
+}

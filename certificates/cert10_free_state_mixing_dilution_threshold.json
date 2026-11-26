@@ -1,0 +1,37 @@
+{
+  "exact_quadratic": "18*a^2 - 16*a + 1 = 0",
+  "exact_root": "(8 - sqrt(46))/18",
+  "rows": [
+    {
+      "alpha": "1/100",
+      "convertible": false,
+      "min_resolvent_gap_on_grid": "-19247/377000"
+    },
+    {
+      "alpha": "1/20",
+      "convertible": false,
+      "min_resolvent_gap_on_grid": "-2963/189800"
+    },
+    {
+      "alpha": "3/50",
+      "convertible": false,
+      "min_resolvent_gap_on_grid": "-7949/1176500"
+    },
+    {
+      "alpha": "7/100",
+      "convertible": true,
+      "min_resolvent_gap_on_grid": "9781/4667000"
+    },
+    {
+      "alpha": "1/10",
+      "convertible": true,
+      "min_resolvent_gap_on_grid": "1303/45500"
+    },
+    {
+      "alpha": "3/20",
+      "convertible": true,
+      "min_resolvent_gap_on_grid": "2537/34840"
+    }
+  ],
+  "theorem": "Theorem 3(c) (exact free-state dilution threshold alpha_min = (8 - sqrt(46))/18 in (67/1000, 68/1000))"
+}

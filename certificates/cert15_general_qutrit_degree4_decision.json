@@ -1,0 +1,30 @@
+{
+  "max_polynomial_degree_2D_minus_2": 4,
+  "sweep": [
+    {
+      "gap": "2/15",
+      "lam": "0"
+    },
+    {
+      "gap": "367138/2888655",
+      "lam": "1/100"
+    },
+    {
+      "gap": "328/2925",
+      "lam": "1/20"
+    },
+    {
+      "gap": "109/1050",
+      "lam": "1/10"
+    },
+    {
+      "gap": "332/3465",
+      "lam": "1/2"
+    },
+    {
+      "gap": "23537/240240",
+      "lam": "2"
+    }
+  ],
+  "theorem": "Theorem 1/2 (general D=3 non-degenerate pair decided by univariate degree-4 polynomial, zero SDPs)"
+}

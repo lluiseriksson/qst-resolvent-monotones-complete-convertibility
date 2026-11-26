@@ -1,0 +1,53 @@
+{
+  "resolvent_gap_sweep": [
+    {
+      "g_rho_minus_g_sig": "1079/385",
+      "lam": "0"
+    },
+    {
+      "g_rho_minus_g_sig": "29624/14355",
+      "lam": "1/100"
+    },
+    {
+      "g_rho_minus_g_sig": "22808/24255",
+      "lam": "1/20"
+    },
+    {
+      "g_rho_minus_g_sig": "9851/17955",
+      "lam": "1/10"
+    },
+    {
+      "g_rho_minus_g_sig": "901912/3711855",
+      "lam": "1/4"
+    },
+    {
+      "g_rho_minus_g_sig": "2347/51480",
+      "lam": "1"
+    },
+    {
+      "g_rho_minus_g_sig": "6760079/8502345135",
+      "lam": "10"
+    }
+  ],
+  "rho_eigenvalues": [
+    "1/25",
+    "7/25",
+    "17/25"
+  ],
+  "rho_weights": [
+    "1/5",
+    "4/5",
+    "0"
+  ],
+  "sigma_eigenvalues": [
+    "1/10",
+    "11/25",
+    "23/50"
+  ],
+  "sigma_weights": [
+    "9/25",
+    "16/25",
+    "0"
+  ],
+  "theorem": "Theorem 3(a) (exact rational full-rank qutrit separation witness: g_rho(lam) > g_sig(lam) for all lam >= 0)"
+}
